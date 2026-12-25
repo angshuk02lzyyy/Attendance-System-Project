@@ -51,8 +51,8 @@ Attendance_System_Project/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/angshuk02lzyyy/employee-attendance-system.git
-cd employee-attendance-system
+git clone https://github.com/angshuk02lzyyy/Attendance-System-Project.git
+cd Attendance-System-Project
 ```
 
 ### 2. Create and activate virtual environment
